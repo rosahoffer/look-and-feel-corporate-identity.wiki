@@ -17,15 +17,15 @@ De ontwerpfase heb ik in deze opdracht overgeslagen, omdat ik alleen in de eerst
 ***
 
 Ik ben begonnen met het verwijderen van een aantal codes in mijn HTML, want dit paste niet meer bij de nieuwe huisstijl.  Ik heb een nieuwe header gemaakt en de home-pagina aangepast. Ook heb in mijn CSS-bestand mijn custom properties toegevoegd. Dat heb ik gedaan op onderstaande manier;
-
+```css
      :root {
      --primary-color-green: #4E7141;
      --secundary-color-orange: #F26F21;
      --secundary-color-bleu: #333467;
      }
-
+```
 Ook wou ik graag een pop-up form maken voor het aanmelden van je stekje. Dit wou ik hebben op de home-pagina. Voor het maken van deze pop-up heb ik JavaScript gebruikt. Zie hieronder welke code ik hiervoor gebruikt heb;
-
+```js
      function openForm() {
      document.getElementById("stekje-aanmelden").style.display = "block";
      }
@@ -33,7 +33,7 @@ Ook wou ik graag een pop-up form maken voor het aanmelden van je stekje. Dit wou
      function closeForm() {
      document.getElementById("stekje-aanmelden").style.display = "none";
      }
-
+```
 ![voorbeeld-popupform](https://user-images.githubusercontent.com/112861375/205625425-b6ca1dd6-e3f2-4b17-a03b-8e5478a632e5.png)
 
 
