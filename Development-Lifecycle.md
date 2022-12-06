@@ -26,15 +26,10 @@ Ik ben begonnen met het verwijderen van een aantal codes in mijn HTML, want dit 
      --secundary-color-bleu: #333467;
      }
 ```
-
-**Container Queries**
-
-Door de interessante les van Krijn ben ik het een en ander te weten gekomen van container queries, Ik heb er alleen nog niet voor gekozen om het te gebruiken, omdat ik het nog niet nodig heb gehad. 
-
+**Pop Up Form**
 
 Ook wou ik graag een pop-up form maken voor het aanmelden van je stekje. Dit wou ik hebben op de home-pagina. Voor het maken van deze pop-up heb ik JavaScript gebruikt. Zie hieronder welke code ik hiervoor gebruikt heb;
 
-**Pop Up Form**
 
 ```js
      function openForm() {
