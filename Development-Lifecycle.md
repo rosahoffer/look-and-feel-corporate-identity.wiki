@@ -16,7 +16,9 @@ De ontwerpfase heb ik in deze opdracht overgeslagen, omdat ik alleen in de eerst
 
 ***
 
-Ik ben begonnen met het verwijderen van een aantal codes in mijn HTML, want dit paste niet meer bij de nieuwe huisstijl.  Ik heb een nieuwe header gemaakt en de home-pagina aangepast. Ook heb in mijn CSS-bestand mijn custom properties toegevoegd. Dat heb ik gedaan op onderstaande manier;
+**Custom Properties**
+
+Ik ben begonnen met het verwijderen van een aantal codes in mijn HTML, want dit paste niet meer bij de nieuwe huisstijl.  Ik heb een nieuwe header gemaakt en de home-pagina aangepast. Ook heb ik in mijn CSS-bestand mijn custom properties toegevoegd. Dat heb ik gedaan op onderstaande manier;
 ```css
      :root {
      --primary-color-green: #4E7141;
@@ -24,7 +26,16 @@ Ik ben begonnen met het verwijderen van een aantal codes in mijn HTML, want dit 
      --secundary-color-bleu: #333467;
      }
 ```
+
+**Container Queries**
+
+Door de interessante les van Krijn ben ik het een en ander te weten gekomen van container queries, Ik heb er alleen nog niet voor gekozen om het te gebruiken, omdat ik het nog niet nodig heb gehad. 
+
+
 Ook wou ik graag een pop-up form maken voor het aanmelden van je stekje. Dit wou ik hebben op de home-pagina. Voor het maken van deze pop-up heb ik JavaScript gebruikt. Zie hieronder welke code ik hiervoor gebruikt heb;
+
+**Pop Up Form**
+
 ```js
      function openForm() {
      document.getElementById("stekje-aanmelden").style.display = "block";
